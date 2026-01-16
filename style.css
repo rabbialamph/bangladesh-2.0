@@ -1,0 +1,173 @@
+body{
+    background-color: rgb(238, 238, 238);
+    margin: 0 160px ;
+    max-width: 1350px;
+    
+}
+
+.head{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 24px;
+    margin-bottom: 24px;
+}
+
+.head h2{
+    font-size: 32px;
+}
+
+.head button{
+    border-radius: 8px;
+    padding: 10px 60px;
+    font-size: 18px;
+    color: rgba(0, 106, 80, 1);
+    border-color: rgba(0, 106, 80, 1);
+}
+
+.hero-container{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(0, 128, 0, 0.107);
+    border-radius: 24px;
+    align-items: center;
+    padding: 60px;
+
+}
+
+.hero-text h2{
+    font-size: 24px;
+    color: rgb(87, 103, 103);
+
+}
+
+.hero-text p{
+    font-size: 56px;
+    font-style: Bold;
+    font-weight: 700;
+    color: black;
+   
+    margin-top: 16px;
+    margin-bottom: 24px;
+}
+
+.hero-text button{
+    background-color: rgba(0, 106, 80, 1);
+    border-radius: 8px;
+    color: beige;
+    padding: 17px 34px;
+    font-style: SemiBold;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.title{
+    font-style: Bold;
+    font-size: 40px;
+    font-weight: 700;
+    margin-top: 80px;
+    margin-bottom: 32px;
+}
+
+.card-container{
+    display: flex;
+    gap: 24px;
+    justify-content: space-between;
+    
+}
+
+.card-details{
+    background-color: white;
+    border: 1px solid rgba(128, 128, 128, 0.281);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.card-details img{
+    width: 64px;
+    height: 64px;
+    margin-bottom: 24px;
+}
+
+.card-text h1{
+    font-style: Bold;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.card-text p{
+    font-style: Regular;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.normal-text{
+    margin-bottom: 32px;
+}
+
+.card-details3{
+    background-color: rgba(247, 235, 207, 1);
+    border: 1px solid rgba(128, 128, 128, 0.281);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.card-details2{
+    background-color: rgba(84, 143, 245, 0.696);
+    border: 1px solid rgba(128, 128, 128, 0.281);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.card-details1{
+    background-color: rgba(129, 180, 252, 0.614);
+    border: 1px solid rgba(128, 128, 128, 0.281);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.card-details3 button{
+    padding: 11px 20px;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    background-color: rgba(255, 194, 57, 1);
+}
+
+.card-details2 button{
+    padding: 11px 20px;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    background-color: rgba(9, 161, 92, 1);
+}
+
+.card-details1 button{
+    padding: 11px 20px;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    background-color: rgba(84, 144, 245, 1);
+}
+
+.card-text2 h1{
+    font-style: Bold;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.card-text2 p{
+    font-style: Regular;
+    font-size: 16px;
+    font-weight: 400;
+    width: 346px;
+    margin-bottom: 32px;
+}
+
+.text-yunus{
+    background-color: white;
+    border-radius: 16px;
+    padding: 48px;
+    margin-top: 32px;
+}
